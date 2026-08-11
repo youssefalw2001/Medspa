@@ -3,8 +3,13 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Aftercare — Consent-First Content for NYC Med Spas</title>
-<meta name="description" content="We turn your before-and-afters into content that books appointments — with a signed consent behind every single frame. Built for New York med spas." />
+<title>Aftercare — Consent-First Content for Med Spas</title>
+<meta name="description" content="We turn your before-and-afters into content that books appointments — with a signed consent behind every single frame. For med spas in Queens, Brooklyn and the Bronx." />
+<meta name="theme-color" content="#FBF7F3" />
+
+<meta property="og:title" content="Aftercare — Consent-First Content for Med Spas" />
+<meta property="og:description" content="Your best marketing is sitting in your camera roll. We turn it into content that books appointments — properly consented." />
+<meta property="og:type" content="website" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -14,25 +19,21 @@
 </head>
 <body>
 
-<!-- texture + light -->
 <div class="grain" aria-hidden="true"></div>
-<div class="spotlight" aria-hidden="true"></div>
 
 <!-- ============ NAV ============ -->
 <header class="nav" id="nav">
   <div class="nav__inner">
-    <a href="#top" class="wordmark">
-      Aftercare<span class="wordmark__reg">®</span>
-    </a>
+    <a href="#top" class="wordmark">Aftercare<span class="wordmark__reg">®</span></a>
     <nav class="nav__links" aria-label="Main">
       <a href="#problem">The Problem</a>
       <a href="#process">Process</a>
-      <a href="#work">Work</a>
+      <a href="#transform">What You Get</a>
       <a href="#pricing">Pricing</a>
     </nav>
-    <a href="#contact" class="btn btn--sm">
+    <a href="#contact" class="btn btn--sm" data-magnet>
       <span>Book a call</span>
-      <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </a>
   </div>
 </header>
@@ -41,56 +42,54 @@
 
 <!-- ============ HERO ============ -->
 <section class="hero">
-  <div class="hero__glow" aria-hidden="true"></div>
-  <div class="wrap">
+  <div class="blobs" aria-hidden="true">
+    <span class="blob blob--1" data-para="0.18"></span>
+    <span class="blob blob--2" data-para="-0.12"></span>
+    <span class="blob blob--3" data-para="0.26"></span>
+  </div>
 
-    <p class="eyebrow reveal" data-delay="0">
+  <div class="wrap hero__wrap">
+
+    <p class="eyebrow" data-fade>
       <span class="eyebrow__dot"></span>
       For med spas in Queens, Brooklyn &amp; the Bronx
     </p>
 
-    <h1 class="hero__title">
-      <span class="line"><span>Your best marketing</span></span>
-      <span class="line"><span>is sitting in your</span></span>
-      <span class="line"><span>camera roll.</span></span>
-      <span class="line"><span class="italic">Legally, it shouldn't be.</span></span>
+    <h1 class="hero__title" data-split>
+      Your best marketing is sitting in your camera roll.
+      <em>Legally, it shouldn't be.</em>
     </h1>
 
-    <div class="hero__meta">
-      <p class="lede reveal" data-delay="500">
+    <div class="hero__foot">
+      <p class="lede" data-fade>
         We turn your before-and-afters into content that books appointments —
         with a <em>signed consent</em> behind every single frame.
       </p>
 
-      <div class="hero__cta reveal" data-delay="620">
-        <a href="#contact" class="btn btn--lg">
+      <div class="hero__cta" data-fade>
+        <a href="#contact" class="btn btn--lg" data-magnet>
           <span>Book a 15-minute call</span>
-          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
         <a href="#process" class="link-quiet">See how it works</a>
       </div>
     </div>
 
   </div>
-
-  <div class="scroll-hint reveal" data-delay="800" aria-hidden="true">
-    <span>Scroll</span>
-    <i></i>
-  </div>
 </section>
 
 <!-- ============ MARQUEE ============ -->
 <section class="marquee" aria-hidden="true">
-  <div class="marquee__track">
+  <div class="marquee__track" id="marquee">
     <div class="marquee__group">
-      <span>Botox</span><i>·</i><span>Dermal Filler</span><i>·</i><span>Microneedling</span><i>·</i>
-      <span>Laser Resurfacing</span><i>·</i><span>PRP</span><i>·</i><span>Body Contouring</span><i>·</i>
-      <span>Chemical Peels</span><i>·</i><span>Skin Tightening</span><i>·</i>
+      <span>Botox</span><i></i><span>Dermal Filler</span><i></i><span>Microneedling</span><i></i>
+      <span>Laser Resurfacing</span><i></i><span>PRP</span><i></i><span>Body Contouring</span><i></i>
+      <span>Chemical Peels</span><i></i><span>Skin Tightening</span><i></i>
     </div>
     <div class="marquee__group">
-      <span>Botox</span><i>·</i><span>Dermal Filler</span><i>·</i><span>Microneedling</span><i>·</i>
-      <span>Laser Resurfacing</span><i>·</i><span>PRP</span><i>·</i><span>Body Contouring</span><i>·</i>
-      <span>Chemical Peels</span><i>·</i><span>Skin Tightening</span><i>·</i>
+      <span>Botox</span><i></i><span>Dermal Filler</span><i></i><span>Microneedling</span><i></i>
+      <span>Laser Resurfacing</span><i></i><span>PRP</span><i></i><span>Body Contouring</span><i></i>
+      <span>Chemical Peels</span><i></i><span>Skin Tightening</span><i></i>
     </div>
   </div>
 </section>
@@ -100,50 +99,49 @@
   <div class="wrap">
 
     <div class="sec-head">
-      <span class="sec-num reveal">01</span>
-      <h2 class="sec-title reveal" data-delay="80">
-        The photos that grow your practice<br />
-        are the same ones that can <span class="italic">end</span> it.
+      <span class="sec-num" data-fade>01</span>
+      <h2 class="sec-title" data-split-lines>
+        The photos that grow your practice are the same ones that can <em>end</em> it.
       </h2>
     </div>
 
     <div class="stats">
-      <article class="stat reveal" data-delay="0">
+      <article class="stat" data-fade>
         <div class="stat__fig" data-count="182000" data-prefix="$">$0</div>
         <p class="stat__label">Fine issued to a healthcare provider for posting patient photos to social media without proper authorization.</p>
       </article>
-      <article class="stat reveal" data-delay="120">
+      <article class="stat" data-fade>
         <div class="stat__fig">2026</div>
         <p class="stat__label">The year New York State escalated its investigations into med spa practices — and warned the public directly.</p>
       </article>
-      <article class="stat reveal" data-delay="240">
+      <article class="stat" data-fade>
         <div class="stat__fig" data-count="8000" data-suffix="+">0</div>
         <p class="stat__label">Med spas now operating across the U.S. Your before-and-afters are the one thing they can't copy.</p>
       </article>
     </div>
 
     <div class="two-col">
-      <div class="reveal">
+      <div data-fade>
         <h3 class="h3">You already know this</h3>
         <p class="body">
           Your best content is already on your phone. Hundreds of results, buried in a
-          camera roll, mixed in with lunch photos and screenshots. Never posted, because
-          finding and editing them is a Sunday-night job that never happens.
+          camera roll between lunch photos and screenshots. Never posted, because finding
+          and editing them is a Sunday-night job that never happens.
         </p>
         <p class="body">
-          Meanwhile the practice down the block posts three times a week and takes
-          the consultation you should have had.
+          Meanwhile the practice down the block posts three times a week and takes the
+          consultation that should have been yours.
         </p>
       </div>
-      <div class="reveal" data-delay="120">
+      <div data-fade>
         <h3 class="h3">Here's the part nobody handles</h3>
         <p class="body">
-          A patient photo is medical information. Posting one without a valid, signed
+          A patient photo is medical information. Posting one without a valid signed
           authorization is a violation — and regulators have issued real fines for exactly that.
         </p>
         <p class="body">
-          Most marketing agencies are general digital shops. They will happily post
-          your patient's face and hand you the risk. <strong>We won't.</strong>
+          Most marketing agencies are general digital shops. They'll happily post your
+          patient's face and hand you the risk. <strong>We won't.</strong>
         </p>
       </div>
     </div>
@@ -151,16 +149,14 @@
   </div>
 </section>
 
-<!-- ============ THE RULE ============ -->
-<section class="rule-band">
+<!-- ============ RULE BAND (dark) ============ -->
+<section class="band">
+  <div class="band__blob" aria-hidden="true" data-para="0.2"></div>
   <div class="wrap">
-    <div class="rule-band__inner reveal">
-      <span class="eyebrow"><span class="eyebrow__dot"></span>Our one non-negotiable</span>
-      <p class="rule-band__text">
-        No signed consent,<br />
-        <span class="italic">no post.</span> Ever.
-      </p>
-      <p class="rule-band__sub">
+    <div class="band__inner">
+      <span class="eyebrow eyebrow--light" data-fade><span class="eyebrow__dot"></span>Our one non-negotiable</span>
+      <p class="band__text" data-split-lines>No signed consent, <em>no post.</em> Ever.</p>
+      <p class="band__sub" data-fade>
         Every image we publish is linked to a signed authorization before it goes anywhere.
         Not filed after. <em>Before.</em>
       </p>
@@ -173,31 +169,30 @@
   <div class="wrap">
 
     <div class="sec-head">
-      <span class="sec-num reveal">02</span>
-      <h2 class="sec-title reveal" data-delay="80">
-        Five steps. Every month.<br />
-        <span class="dim">You do step one.</span>
-      </h2>
+      <span class="sec-num" data-fade>02</span>
+      <h2 class="sec-title" data-split-lines>Five steps, every month. You only do the first one.</h2>
     </div>
 
-    <ol class="steps">
-      <li class="step reveal">
+    <ol class="steps" id="steps">
+      <span class="steps__rail" aria-hidden="true"><i id="railFill"></i></span>
+
+      <li class="step" data-fade>
         <span class="step__n">01</span>
         <div class="step__body">
           <h3>Your team shoots</h3>
           <p>Your injector takes before-and-afters the way she already does. Nothing changes in the treatment room.</p>
         </div>
-        <span class="step__who">You</span>
+        <span class="step__who step__who--you">You</span>
       </li>
-      <li class="step reveal" data-delay="90">
+      <li class="step" data-fade>
         <span class="step__n">02</span>
         <div class="step__body">
           <h3>Patient signs consent</h3>
-          <p>A signed authorization is captured and attached to that specific photo set. If it isn't signed, the photo never enters the pipeline.</p>
+          <p>A signed authorization is captured and attached to that exact photo set. No signature, no pipeline.</p>
         </div>
         <span class="step__who">Us</span>
       </li>
-      <li class="step reveal" data-delay="180">
+      <li class="step" data-fade>
         <span class="step__n">03</span>
         <div class="step__body">
           <h3>Upload to your private vault</h3>
@@ -205,7 +200,7 @@
         </div>
         <span class="step__who">Us</span>
       </li>
-      <li class="step reveal" data-delay="270">
+      <li class="step" data-fade>
         <span class="step__n">04</span>
         <div class="step__body">
           <h3>We build eight posts</h3>
@@ -213,7 +208,7 @@
         </div>
         <span class="step__who">Us</span>
       </li>
-      <li class="step reveal" data-delay="360">
+      <li class="step" data-fade>
         <span class="step__n">05</span>
         <div class="step__body">
           <h3>We publish &amp; report</h3>
@@ -223,65 +218,134 @@
       </li>
     </ol>
 
-    <p class="foot-note reveal">Roughly fifteen minutes of your time per month. That's the entire ask.</p>
+    <p class="foot-note" data-fade>Roughly fifteen minutes of your time per month. That's the entire ask.</p>
 
   </div>
 </section>
 
-<!-- ============ WORK / SLIDER ============ -->
-<section class="section section--tight" id="work">
+<!-- ============ TRANSFORM ============ -->
+<section class="section section--flush" id="transform">
   <div class="wrap">
 
     <div class="sec-head">
-      <span class="sec-num reveal">03</span>
-      <h2 class="sec-title reveal" data-delay="80">
-        The format that sells<br />
-        without saying a word.
-      </h2>
+      <span class="sec-num" data-fade>03</span>
+      <h2 class="sec-title" data-split-lines>From buried in your phone to booking appointments.</h2>
     </div>
 
-    <div class="showcase reveal" data-delay="120">
-      <!--
-        ─────────────────────────────────────────────────────────────
-        REPLACE THESE TWO IMAGES WITH REAL CONSENTED CLIENT PHOTOS.
-        Do not use stock photos of faces. Do not use another
-        practice's results. Use your own work, with signed consent.
-        Swap the <div class="ph"> blocks for <img> tags.
-        ─────────────────────────────────────────────────────────────
-      -->
-      <div class="compare" id="compare">
-        <div class="compare__pane compare__pane--after">
-          <div class="ph ph--after"><span>After</span></div>
+    <div class="transform" id="transform-stage">
+
+      <!-- BEFORE : messy camera roll -->
+      <figure class="tf-col tf-col--before">
+        <figcaption class="tf-cap"><span class="tf-tag">Before</span> Your camera roll</figcaption>
+        <div class="phone" data-tilt>
+          <div class="phone__notch" aria-hidden="true"></div>
+          <div class="phone__screen">
+            <div class="phone__bar">
+              <span>Recents</span>
+              <b>1,482</b>
+            </div>
+            <div class="roll" aria-hidden="true">
+              <span class="tile tile--doc"><i></i><i></i><i></i></span>
+              <span class="tile tile--skin"></span>
+              <span class="tile tile--shot"><i></i><i></i></span>
+              <span class="tile tile--skin2"></span>
+              <span class="tile tile--food"></span>
+              <span class="tile tile--doc"><i></i><i></i><i></i></span>
+              <span class="tile tile--skin3"></span>
+              <span class="tile tile--shot"><i></i><i></i></span>
+              <span class="tile tile--dark"></span>
+              <span class="tile tile--skin"></span>
+              <span class="tile tile--food"></span>
+              <span class="tile tile--skin2"></span>
+              <span class="tile tile--shot"><i></i><i></i></span>
+              <span class="tile tile--skin3"></span>
+              <span class="tile tile--doc"><i></i><i></i><i></i></span>
+              <span class="tile tile--skin"></span>
+              <span class="tile tile--dark"></span>
+              <span class="tile tile--food"></span>
+              <span class="tile tile--skin2"></span>
+              <span class="tile tile--doc"><i></i><i></i><i></i></span>
+              <span class="tile tile--skin3"></span>
+            </div>
+          </div>
         </div>
-        <div class="compare__pane compare__pane--before" id="comparePane">
-          <div class="ph ph--before"><span>Before</span></div>
-        </div>
-        <div class="compare__handle" id="compareHandle" role="slider" aria-label="Compare before and after" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" tabindex="0">
-          <i></i>
-          <span class="compare__grip">
-            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 6 5 12l4 6M15 6l4 6-4 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          </span>
-        </div>
+        <p class="tf-note">1,482 photos. Nine good results in there somewhere. None of them posted, none of them consented.</p>
+      </figure>
+
+      <!-- ARROW -->
+      <div class="tf-arrow" aria-hidden="true">
+        <svg viewBox="0 0 120 24" fill="none" preserveAspectRatio="none">
+          <path id="arrowPath" d="M2 12h104" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="4 6"/>
+          <path d="M100 5l8 7-8 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
       </div>
-      <p class="showcase__cap">
-        Drag to compare · Placeholder shown. Your gallery replaces this.
-      </p>
+
+      <!-- AFTER : finished post -->
+      <figure class="tf-col tf-col--after">
+        <figcaption class="tf-cap"><span class="tf-tag tf-tag--rose">After</span> A finished post</figcaption>
+        <div class="post" data-tilt>
+          <div class="post__head">
+            <span class="post__av" aria-hidden="true"></span>
+            <div class="post__id">
+              <b>yourmedspa</b>
+              <small>Forest Hills, Queens</small>
+            </div>
+            <span class="post__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          </div>
+
+          <div class="post__media" aria-hidden="true">
+            <div class="ba">
+              <div class="ba__half ba__half--b"><span>Before</span></div>
+              <div class="ba__half ba__half--a"><span>After</span></div>
+            </div>
+            <span class="post__badge">Consent on file</span>
+          </div>
+
+          <div class="post__acts" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 20s-7-4.5-7-9.5A3.9 3.9 0 0 1 12 8a3.9 3.9 0 0 1 7 2.5c0 5-7 9.5-7 9.5z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            <svg viewBox="0 0 24 24" fill="none"><path d="M21 12a8 8 0 1 1-3.2-6.4L21 5l-1 4-4-1" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <svg viewBox="0 0 24 24" fill="none"><path d="M4 4l16 8-16 8 3-8-3-8z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            <span class="post__save" aria-hidden="true"></span>
+          </div>
+
+          <div class="post__cap">
+            <b>1,204 likes</b>
+            <p><b>yourmedspa</b> Three weeks after 0.5ml. Subtle is the whole point. Consultations link in bio.</p>
+          </div>
+        </div>
+        <p class="tf-note">Edited, branded, metadata stripped, consent attached. Scheduled without you touching it.</p>
+      </figure>
+
     </div>
+
+    <p class="showcase__cap" data-fade>Sample layout · illustrative mockup, not a patient result</p>
 
     <div class="cards">
-      <article class="card reveal">
+      <article class="card" data-fade>
+        <span class="card__ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M20 7L9.5 17.5 4 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
         <h3>Consent, attached</h3>
         <p>Every frame carries its authorization. If a patient withdraws, we pull the post and log it.</p>
       </article>
-      <article class="card reveal" data-delay="90">
+      <article class="card" data-fade>
+        <span class="card__ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M4 4l16 16M10 6h8a1 1 0 011 1v8M14 18H6a1 1 0 01-1-1V9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
         <h3>Metadata stripped</h3>
         <p>Phone photos carry location and device data. We remove it before anything is published.</p>
       </article>
-      <article class="card reveal" data-delay="180">
+      <article class="card" data-fade>
+        <span class="card__ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 3l2.6 5.9 6.4.6-4.8 4.3 1.4 6.2L12 16.9 6.4 20l1.4-6.2L3 9.5l6.4-.6L12 3z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </span>
         <h3>Your brand, not ours</h3>
-        <p>Your type, your palette, your tone. The work should look like it came from inside your practice.</p>
+        <p>Your type, your palette, your tone. It should look like it came from inside your practice.</p>
       </article>
-      <article class="card reveal" data-delay="270">
+      <article class="card" data-fade>
+        <span class="card__ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M6 3h9l4 4v14H6z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M14 3v5h5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        </span>
         <h3>You own everything</h3>
         <p>Files, captions, templates. If you leave, you leave with all of it. No hostage-taking.</p>
       </article>
@@ -295,136 +359,121 @@
   <div class="wrap">
 
     <div class="sec-head">
-      <span class="sec-num reveal">04</span>
-      <h2 class="sec-title reveal" data-delay="80">
-        Start small.<br />
-        <span class="dim">Prove it, then scale.</span>
-      </h2>
+      <span class="sec-num" data-fade>04</span>
+      <h2 class="sec-title" data-split-lines>Start small. Prove it, then scale.</h2>
     </div>
 
     <div class="tiers">
 
-      <article class="tier reveal">
-        <header>
-          <span class="tier__tag">Pilot</span>
-          <div class="tier__price"><span class="cur">$</span>500<span class="per">/ one month</span></div>
-        </header>
-        <p class="tier__pitch">A single month, so you can see the work before you commit to anything.</p>
+      <article class="tier" data-fade>
+        <span class="tier__tag">Pilot</span>
+        <div class="tier__price"><span class="cur">$</span>500<span class="per">one month</span></div>
+        <p class="tier__pitch">A single month, so you can see the work before committing to anything.</p>
         <ul class="ticks">
           <li>8 finished posts</li>
           <li>Consent workflow set up</li>
           <li>Private upload vault</li>
           <li>End-of-month report</li>
-          <li>No contract. Walk away after.</li>
+          <li>No contract — walk away after</li>
         </ul>
-        <a href="#contact" class="btn btn--ghost btn--full"><span>Start a pilot</span></a>
+        <a href="#contact" class="btn btn--ghost btn--full" data-magnet><span>Start a pilot</span></a>
       </article>
 
-      <article class="tier tier--feature reveal" data-delay="100">
+      <article class="tier tier--feature" data-fade>
         <span class="tier__ribbon">Most practices</span>
-        <header>
-          <span class="tier__tag">Studio</span>
-          <div class="tier__price"><span class="cur">$</span>1,500<span class="per">/ month</span></div>
-        </header>
+        <span class="tier__tag">Studio</span>
+        <div class="tier__price"><span class="cur">$</span>1,500<span class="per">per month</span></div>
         <p class="tier__pitch">The monthly engine. Content out the door every week, consent handled, nothing on your plate.</p>
         <ul class="ticks">
-          <li>8 finished posts per month</li>
+          <li>8 posts a month (2 per week)</li>
           <li>Full consent capture &amp; storage</li>
-          <li>Metadata stripping on every file</li>
+          <li>Metadata stripped from every file</li>
           <li>Signed Business Associate Agreement</li>
           <li>One-tap approvals</li>
           <li>Monthly performance report</li>
           <li>Reply within one business day</li>
         </ul>
-        <a href="#contact" class="btn btn--full"><span>Book a call</span>
-          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <a href="#contact" class="btn btn--full" data-magnet><span>Book a call</span>
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
       </article>
 
-      <article class="tier reveal" data-delay="200">
-        <header>
-          <span class="tier__tag">Multi-site</span>
-          <div class="tier__price">Custom</div>
-        </header>
-        <p class="tier__pitch">More than one location, or more than eight posts a month.</p>
+      <article class="tier" data-fade>
+        <span class="tier__tag">Daily</span>
+        <div class="tier__price"><span class="cur">$</span>3,500<span class="per">per month</span></div>
+        <p class="tier__pitch">Posting every day. Eight real results plus educational and behind-the-scenes content.</p>
         <ul class="ticks">
+          <li>30 posts a month</li>
           <li>Everything in Studio</li>
-          <li>Per-location vaults &amp; reporting</li>
-          <li>Higher output volume</li>
+          <li>Treatment explainers &amp; aftercare</li>
+          <li>Staff and behind-the-scenes</li>
           <li>Staff training on photo protocol</li>
         </ul>
-        <a href="#contact" class="btn btn--ghost btn--full"><span>Talk to us</span></a>
+        <a href="#contact" class="btn btn--ghost btn--full" data-magnet><span>Talk to us</span></a>
       </article>
 
     </div>
 
-    <p class="foot-note reveal">
-      No setup fee. No annual contract. Cancel with 30 days' notice.
-    </p>
+    <p class="foot-note" data-fade>No setup fee. No annual contract. Cancel with 30 days' notice.</p>
 
   </div>
 </section>
 
 <!-- ============ FAQ ============ -->
-<section class="section section--tight" id="faq">
+<section class="section section--flush" id="faq">
   <div class="wrap">
     <div class="sec-head">
-      <span class="sec-num reveal">05</span>
-      <h2 class="sec-title reveal" data-delay="80">Straight answers.</h2>
+      <span class="sec-num" data-fade>05</span>
+      <h2 class="sec-title" data-split-lines>Straight answers.</h2>
     </div>
 
     <div class="faq">
-      <details class="qa reveal">
+      <details class="qa" data-fade>
         <summary>Do you write the consent form?</summary>
-        <div class="qa__body"><p>No — and that's deliberate. We use <em>your</em> practice's own authorization form, the one your attorney already approved. We make sure it gets signed and attached every single time, which is where practices actually slip. If you don't have one, we'll tell you exactly what to ask your attorney for.</p></div>
+        <div class="qa__body"><p>No — deliberately. We use <em>your</em> practice's own authorization form, the one your attorney already approved. We make sure it gets signed and attached every single time, which is where practices actually slip. If you don't have one, we'll tell you exactly what to ask your attorney for.</p></div>
       </details>
-      <details class="qa reveal" data-delay="70">
+      <details class="qa" data-fade>
         <summary>Will you sign a BAA?</summary>
         <div class="qa__body"><p>Yes. Because we handle patient images, we sign a Business Associate Agreement with every practice before a single photo moves. If an agency won't sign one, that tells you something.</p></div>
       </details>
-      <details class="qa reveal" data-delay="140">
+      <details class="qa" data-fade>
         <summary>How much of my time does this take?</summary>
         <div class="qa__body"><p>About fifteen minutes a month. Your team shoots as usual; you tap approve on a batch. That's it.</p></div>
       </details>
-      <details class="qa reveal" data-delay="210">
-        <summary>Can you promise me X new patients?</summary>
-        <div class="qa__body"><p>No, and you should be suspicious of anyone who does. What we commit to is output and compliance: eight finished posts a month, published on schedule, every one properly consented. We report the numbers honestly, including the flat months.</p></div>
+      <details class="qa" data-fade>
+        <summary>Can you promise me a number of new patients?</summary>
+        <div class="qa__body"><p>No, and be suspicious of anyone who does. What we commit to is output and compliance: eight finished posts a month, published on schedule, every one properly consented. We report the numbers honestly, including the flat months.</p></div>
       </details>
-      <details class="qa reveal" data-delay="280">
+      <details class="qa" data-fade>
+        <summary>Do I have to give you my Instagram password?</summary>
+        <div class="qa__body"><p>Never. You add us through Meta Business Suite, and you can remove us with two taps at any time. We don't hold your credentials.</p></div>
+      </details>
+      <details class="qa" data-fade>
         <summary>What if a patient changes her mind?</summary>
         <div class="qa__body"><p>We pull the post, remove the file, and log the withdrawal with a date. Consent isn't permanent and we don't treat it that way.</p></div>
-      </details>
-      <details class="qa reveal" data-delay="350">
-        <summary>Do you work with practices outside New York?</summary>
-        <div class="qa__body"><p>Right now we're focused on Queens, Brooklyn and the Bronx. Being local means we can come shoot in your space when a batch needs it.</p></div>
       </details>
     </div>
   </div>
 </section>
 
-<!-- ============ CONTACT ============ -->
+<!-- ============ CTA ============ -->
 <section class="cta" id="contact">
-  <div class="cta__glow" aria-hidden="true"></div>
+  <div class="cta__blob" aria-hidden="true" data-para="-0.18"></div>
   <div class="wrap">
     <div class="cta__inner">
-      <span class="eyebrow reveal"><span class="eyebrow__dot"></span>Next step</span>
-      <h2 class="cta__title reveal" data-delay="80">
-        Fifteen minutes.<br />
-        <span class="italic">One question:</span><br />
-        who handles your photos?
-      </h2>
-      <p class="cta__sub reveal" data-delay="160">
-        No deck, no pitch. We'll look at your last thirty posts and tell you
-        what we'd change — whether or not you hire us.
+      <span class="eyebrow" data-fade><span class="eyebrow__dot"></span>Next step</span>
+      <h2 class="cta__title" data-split-lines>Fifteen minutes. One question: who handles your photos?</h2>
+      <p class="cta__sub" data-fade>
+        No deck, no pitch. We'll look at your last thirty posts and tell you what we'd
+        change — whether or not you hire us.
       </p>
-
-      <div class="cta__actions reveal" data-delay="240">
-        <!-- REPLACE: your real booking link, email and Instagram handle -->
-        <a href="mailto:hello@example.com" class="btn btn--lg">
+      <div class="cta__actions" data-fade>
+        <!-- REPLACE with your real email and Instagram -->
+        <a href="mailto:hello@example.com" class="btn btn--lg" data-magnet>
           <span>Book a call</span>
-          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
         </a>
-        <a href="https://instagram.com" class="btn btn--ghost btn--lg"><span>DM on Instagram</span></a>
+        <a href="https://instagram.com" class="btn btn--ghost btn--lg" data-magnet><span>DM on Instagram</span></a>
       </div>
     </div>
   </div>
@@ -438,23 +487,27 @@
     <div class="foot__grid">
       <div class="foot__brand">
         <span class="wordmark">Aftercare<span class="wordmark__reg">®</span></span>
-        <p>Consent-first content for medical aesthetic practices. Queens · Brooklyn · Bronx.</p>
+        <p>Consent-first content for medical aesthetic practices.<br />Queens · Brooklyn · Bronx</p>
       </div>
       <nav class="foot__nav" aria-label="Footer">
         <a href="#problem">The Problem</a>
         <a href="#process">Process</a>
-        <a href="#work">Work</a>
+        <a href="#transform">What You Get</a>
         <a href="#pricing">Pricing</a>
         <a href="#faq">FAQ</a>
       </nav>
       <div class="foot__legal">
-        <p>We are a marketing studio, not a law firm or a medical provider. We do not give legal or medical advice.</p>
+        <p>We are a marketing studio — not a law firm and not a medical provider. We do not give legal or medical advice.</p>
         <p class="foot__copy">© <span id="yr">2026</span> Aftercare Studio</p>
       </div>
     </div>
   </div>
 </footer>
 
+<script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/SplitText.min.js"></script>
 <script src="script.js"></script>
 </body>
 </html>
